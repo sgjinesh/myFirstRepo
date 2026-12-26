@@ -1,0 +1,2 @@
+this is code change for commit --amend command
+this is change is change in file for commit --amend along with feature 3 file
